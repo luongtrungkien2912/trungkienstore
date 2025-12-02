@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="../index.html"><img src="/ASM/asm1/images/logo.png" alt="" class="logo"></a>
+    <div class="center">     
+        <div class="box-left"></div>
+        <div class="box-right">
+            <h1>Đăng Nhập</h1>
+            <p><span>Shop Lego nhỏ nhất Việt Nam</span></p>
+            <div class="button">
+                <button class="fb"><i class="fa fa-facebook"></i> Log in with Facebook</button>
+                <button class="apple"><i class="fa fa-apple"></i> Apple ID </button>
+            </div>
+            <p class="hoac"><span>Hoặc</span></p>
+            <div class="form">
+                <table>
+                    <tr>
+                        <td><input type="text" name="" id="" placeholder="Full Name"></td>
+                        <td width="3%"></td>
+                        <td><input type="text" name="" id="" placeholder="Username"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="3"><input type="email" name="" id="" placeholder="Email Address"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="3"><input type="password" name="" id="" placeholder="Password"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="3"><input type="checkbox" name="" id=""><label for="">Tôi đồng ý với <a href="#">chính sách</a>, <a href="#">điều khoản</a> và <a href="#">nội quy</a> Trung Kien Store.</label></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="submit" value="Đăng Nhập">
+                        </td>
+                    </tr>
+                </table>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+<script>
+    var  l=document.querySelector('#ochu');
+    var  s=document.querySelector('#oso');
+    var  y=document.querySelector('#osol');
+    var  i=document.querySelector('#oemail');
+  //   var  u=document.querySelector('#aaa');
+      function chon(){
+          if(l.value==""){
+              document.querySelector("#hienloi").innerText="bạn chưa nhập thông tin";
+              document.querySelector("#hienso").innerText="";
+              document.querySelector("#solai").innerText="";
+              document.querySelector("#email").innerText="";
+          }else{
+              document.querySelector("#hienloi").innerText="";
+          }
+      
+          }
+      function chonso(){
+          if(s.value==""){
+              document.querySelector("#hienso").innerText="bạn chưa nhập mật khẩu";
+              document.querySelector("#hienloi").innerText="";
+          
+              document.querySelector("#solai").innerText="";
+              document.querySelector("#email").innerText="";
+          }else{
+              document.querySelector("#hienso").innerText="";
+          }
+      }
+      function chonsol(){
+         
+          if(s.value!= y.value){
+              document.querySelector("#solai").innerText="mật khẩu không giống";
+          }
+          if(y.value==""){
+              document.querySelector("#solai").innerText="bạn chưa nhập lại mật khẩu";
+              document.querySelector("#hienloi").innerText="";
+              document.querySelector("#hienso").innerText="";
+              document.querySelector("#email").innerText="";
+          }else{
+              document.querySelector("#solai").innerText="";
+          }
+      
+      
+          }
+      function chonemail(){
+          if(i.value==""){
+              document.querySelector("#email").innerText="bạn chưa nhập email";
+              document.querySelector("#hienloi").innerText="";
+              document.querySelector("#hienso").innerText="";
+              document.querySelector("#solai").innerText="";
+             
+          }else{
+              document.querySelector("#email").innerText="";
+          }
+      }
+          function bam(){
+              let arrt = document.getElementsByName('rdGT');
+              for (let i = 0; i < arrt.length; i++) {
+                  if (arrt[i].checked == true) {
+                      return true;}
+        
+   }
+   return false;
+  }
+   function bam1(){
+      if( bam()== false){
+          document.querySelector("#aaa").innerText="bạn chưa chon giới tính";
+      return;
+   }
+   document.querySelector("#aaa").innerText="";
+  }
+  </script>
